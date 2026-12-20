@@ -1,4 +1,4 @@
-# Hi I'm [Rahma Aharas](https://github.com/popririgyal/my-profile.git) 👋
+# Hi I'm [Rahma Aharas](https://popririgyal.github.io/) 👋
 
 🎓 Computer Science Student
 
