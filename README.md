@@ -4,4 +4,6 @@
 
 💻 Passionate about programming, problem-solving, and technology.
 
-💻 C/C++ | Python | HTML | CSS
+💻 C/C++ | Python | HTML | CSS.
+
+📚 Always learning, exploring new technologies, and improving my skills.
